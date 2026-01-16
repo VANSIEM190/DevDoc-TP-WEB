@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documentation DevDoc | HTML, CSS & Algo</title>
+    <link rel="stylesheet" href="./doc.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo">Dev<span>Doc</span></div>
+      <a href="index.html" class="back-home">Retour à l'accueil</a>
+    </header>
+
+    <div class="doc-layout">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar">
+        <div class="sidebar-section">
+          <h3>HTML5</h3>
+          <ul>
+            <li><a href="#html-intro">Introduction</a></li>
+            <li><a href="#html-semantic">Sémantique</a></li>
+            <li><a href="#html-forms">Formulaires</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <h3>CSS3</h3>
+          <ul>
+            <li><a href="#css-flexbox">Flexbox</a></li>
+            <li><a href="#css-grid">CSS Grid</a></li>
+            <li><a href="#css-variables">Variables</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <h3>Algorithmes</h3>
+          <ul>
+            <li><a href="#algo-basics">Bases</a></li>
+            <li><a href="#algo-sorting">Tri (Sorting)</a></li>
+            <li><a href="#algo-search">Recherche</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="content">
+        <!-- Section HTML -->
+        <section id="html-intro" class="doc-section">
+          <h1>Introduction au HTML5</h1>
+          <p>
+            Le HTML (HyperText Markup Language) est le langage de balisage
+            standard pour la création de pages web. Il définit la structure
+            sémantique du contenu.
+          </p>
+          <div class="code-block">
+            <div class="code-lang">html</div>
+            <pre><code>&lt;article&gt;
+  &lt;h2&gt;Titre de l'article&lt;/h2&gt;
+  &lt;p&gt;Contenu textuel important...&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+          </div>
+        </section>
+
+        <section id="html-semantic" class="doc-section">
+          <h2>Balisage Sémantique</h2>
+          <p>
+            Utiliser des balises comme <code>&lt;main&gt;</code>,
+            <code>&lt;nav&gt;</code>, et <code>&lt;section&gt;</code> améliore
+            l'accessibilité et le référencement (SEO).
+          </p>
+        </section>
+
+        <hr />
+
+        <!-- Section CSS -->
+        <section id="css-flexbox" class="doc-section">
+          <h1>Mise en page CSS : Flexbox</h1>
+          <p>
+            Flexbox permet de concevoir des structures de mise en page flexibles
+            à une dimension sans utiliser de propriétés de flottement ou de
+            positionnement complexe.
+          </p>
+          <div class="code-block">
+            <div class="code-lang">css</div>
+            <pre><code>.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}</code></pre>
+          </div>
+        </section>
+
+        <hr />
+
+        <!-- Section Algorithmes -->
+        <section id="algo-basics" class="doc-section">
+          <h1>Logique Algorithmique</h1>
+          <p>
+            Un algorithme est une suite finie et non ambiguë d'instructions
+            permettant de donner la réponse à un problème.
+          </p>
+          <div class="info-box">
+            <strong>Note :</strong> La complexité temporelle (Big O) est
+            essentielle pour évaluer l'efficacité d'un algorithme.
+          </div>
+          <h3>Exemple : Inversion d'une chaîne</h3>
+          <div class="code-block">
+            <div class="code-lang">pseudocode</div>
+            <pre><code>FONCTION inverser(texte)
+  Resultat = ""
+  POUR i de longueur(texte) à 0
+    Resultat = Resultat + texte[i]
+  FIN POUR
+  RETOURNER Resultat
+FIN FONCTION</code></pre>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
